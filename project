@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parallel Programming Concepts</title>
+</head>
+<body>
+
+<h2>Synchronization mechanisms in shared-memory programming</h2>
+<p>
+Synchronization is used to control access to shared data among multiple threads
+to avoid conflicts. Common mechanisms include <b>mutex locks, semaphores,
+barriers, and condition variables</b>. These ensure that only one thread
+accesses the critical section at a time and that threads coordinate properly.
+</p>
+
+<h2>Communication in distributed-memory systems using MPI</h2>
+<p>
+In distributed-memory systems, each processor has its own memory. Communication
+occurs by passing messages between processes using MPI (Message Passing Interface).
+Functions like <b>MPI_Send</b> and <b>MPI_Recv</b> are used to transfer data
+between different processes.
+</p>
+
+<h2>Fork–Join Execution Model in OpenMP</h2>
+<p>
+In the OpenMP fork–join model, the program starts with a single master thread.
+When a parallel region is encountered, the master thread creates multiple
+worker threads (fork). These threads execute tasks in parallel and after
+completion they combine back into a single thread (join).
+</p>
+
+<h2>Role of Compiler Directives in OpenMP</h2>
+<p>
+Compiler directives in OpenMP such as <b>#pragma omp parallel</b> and
+<b>#pragma omp for</b> instruct the compiler to parallelize the program.
+They help define parallel regions, work sharing, and synchronization without
+changing the main program structure.
+</p>
+
+</body>
+</html>
